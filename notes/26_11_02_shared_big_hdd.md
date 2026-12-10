@@ -53,5 +53,5 @@ ls /shared/big
 ```
 
 Notes:
-- `x-systemd.requires=tailscaled.service`: 100.79.213.117 is a Tailscale address, so this waits until Tailscale is up.
+- `x-systemd.requires=tailscaled.service`: __IP_JOHN_DESKTOP__ is a Tailscale address, so this waits until Tailscale is up.
 - `x-systemd.automount`: mounts on first access, so boot doesn't hang if the desktop is unreachable.
