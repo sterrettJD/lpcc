@@ -39,7 +39,7 @@ while IFS='=' read -r real_ip placeholder; do
 
     if [[ "$mode" == "clean" ]]; then
         # IP -> placeholder.
-        # \b is a word boundary, so 10.0.0.1 won't match inside 110.0.0.12
+        # \b is a word boundary, so one won't match inside another
         sed_rules+=(-e "s/\b${escaped_ip}\b/${placeholder}/g")
     else
         # Placeholder -> real IP
