@@ -1,0 +1,2 @@
+config/* filter=ipsanitize
+notes/*.md filter=ipsanitize
