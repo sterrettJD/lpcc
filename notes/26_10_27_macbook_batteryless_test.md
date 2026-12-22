@@ -97,3 +97,7 @@ Core	Avg_MHz	Busy%	Bzy_MHz	PkgTmp	PkgWatt
 ## 5. Disconnect the battery and boot
 
 Follow steps [here](https://www.youtube.com/watch?v=0nVMJ3w-bm4). In my case, it kept spinning up the fans, starting the screen, then dying. I realized my charger is 45W, which may not be enough for this computer to run without battery. Ordering a new one...
+
+## 6. Run without battery (85W charger)
+
+With the new charger it runs, but without a battery the Mac locks the CPU at 800MHz. Removing that lock made it jump to full speed and shut off within about 20 seconds, so I'm giving up on it until I replace the battery.
